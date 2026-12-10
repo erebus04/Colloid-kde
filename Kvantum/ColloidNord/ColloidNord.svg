@@ -48,7 +48,7 @@
     <linearGradient
        id="color-primary">
       <stop
-         stop-color="#5e81ac"
+         stop-color="#3f6fb5"
          offset="1"
          id="stop22" />
     </linearGradient>
@@ -191,7 +191,7 @@
      cx="98"
      cy="783.99"
      r="5"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <g
      id="button-default-indicator"
      transform="translate(-367.5 -2.5001)">
@@ -589,42 +589,42 @@
      y="167"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-pattern-normal-bottom"
      x="32"
      y="187"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-pattern-normal-topleft"
      x="20"
      y="167"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-pattern-normal-topright"
      x="44"
      y="167"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-pattern-normal-bottomleft"
      x="20"
      y="187"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-pattern-normal-bottomright"
      x="44"
      y="187"
      width="12"
      height="12"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="progress-normal-top"
      x="71"
@@ -718,7 +718,7 @@
        width="8"
        height="8"
        id="rect186"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
   </g>
   <g
      id="progress-pattern-normal-left"
@@ -729,7 +729,7 @@
        width="8"
        height="8"
        id="rect189"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
   </g>
   <g
      id="progress-pattern-normal-right"
@@ -740,7 +740,7 @@
        width="8"
        height="8"
        id="rect192"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
   </g>
   <g
      id="progress-normal-left"
@@ -2532,7 +2532,7 @@
        cy="416"
        r="8"
        id="circle741"
-       style="stroke-width:1.6;fill:#5e81ac;fill-opacity:1" />
+       style="stroke-width:1.6;fill:#3f6fb5;fill-opacity:1" />
     <circle
        cx="328"
        cy="416"
@@ -2561,7 +2561,7 @@
        cy="416"
        r="8"
        id="circle748"
-       style="stroke-width:1.6;fill:#5e81ac;fill-opacity:1" />
+       style="stroke-width:1.6;fill:#3f6fb5;fill-opacity:1" />
     <circle
        cx="372"
        cy="416"
@@ -2590,7 +2590,7 @@
        cy="416"
        r="8"
        id="circle753"
-       style="stroke-width:0.727273;fill:#5e81ac;fill-opacity:1" />
+       style="stroke-width:0.727273;fill:#3f6fb5;fill-opacity:1" />
     <circle
        cx="350"
        cy="416"
@@ -2611,7 +2611,7 @@
     <path
        d="m 328,431 c -3.8423,0 -7,3.1577 -7,7 0,3.8423 3.1577,7 7,7 h 0.002 0.002 c 1.87564,-0.003 3.67272,-0.76017 4.98632,-2.09961 l -0.5332,0.38867 c -0.11526,0.0576 0.0157,0.0317 0.31836,-0.19531 l 0.12305,-0.0918 4.90234,-5.00195 -1.37305,-1.40039 -3.39843,-3.4668 C 331.71163,431.77081 329.89527,431.00042 328,431 Z m 0,4 c 0.81332,1.8e-4 1.58867,0.3294 2.1543,0.91406 l 0.006,0.004 2.03906,2.08203 -1.82031,1.85547 -0.01,0.006 -0.23437,0.23828 C 329.5716,440.67385 328.80272,440.9983 327.99805,441 326.31849,440.99896 325,439.67984 325,438 c 0,-1.6805 1.3195,-3 3,-3 z"
        id="path53563"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
     <path
        d="m 335,438 -3.4079,-3.4767 c -0.94165,-0.97333 -2.2378,-1.5231 -3.5921,-1.5234 -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path53561"
@@ -2634,28 +2634,28 @@
      y="287.02"
      width="8"
      height="8"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="slider-toggled-bottomright"
      x="290.95"
      y="303.02"
      width="8"
      height="8"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="slider-toggled-topleft"
      x="282.95"
      y="287.02"
      width="8"
      height="8"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="slider-toggled-bottomleft"
      x="282.95"
      y="303.02"
      width="8"
      height="8"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <rect
      id="slider-normal-topright"
      x="310.95"
@@ -2693,7 +2693,7 @@
        width="8"
        height="8"
        id="rect802"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
   </g>
   <g
      id="slider-toggled-left"
@@ -2704,7 +2704,7 @@
        width="8"
        height="8"
        id="rect805"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
   </g>
   <g
      id="slider-normal-left"
@@ -2723,7 +2723,7 @@
      y="615"
      width="15"
      height="15"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <g
      id="menuitem-tearoff-focused"
      transform="translate(83.742 -272.34)">
@@ -2739,7 +2739,7 @@
        d="m227.24 689h-2.2462v2h2.2462zm-4.4924 0h-2.2461v2h2.2461z"
        fill="#4285f4"
        id="path814"
-       style="fill:#5e81ac" />
+       style="fill:#3f6fb5" />
   </g>
   <g
      id="menuitem-tearoff-normal"
@@ -3580,7 +3580,7 @@
        id="rect1573" />
     <path
        d="m1-80c-3.324 0-6 2.676-6 6h6z"
-       style="paint-order:markers stroke fill;fill:#5e81ac;fill-opacity:1"
+       style="paint-order:markers stroke fill;fill:#3f6fb5;fill-opacity:1"
        id="path1575" />
   </g>
   <g
@@ -3591,7 +3591,7 @@
        y="-80"
        width="26"
        height="6"
-       style="paint-order:markers stroke fill;fill:#5e81ac;fill-opacity:1"
+       style="paint-order:markers stroke fill;fill:#3f6fb5;fill-opacity:1"
        id="rect1578" />
   </g>
   <g
@@ -3602,7 +3602,7 @@
        y="-74"
        width="26"
        height="26.000259"
-       style="fill:#5e81ac;fill-opacity:1;stroke-width:1.00001;paint-order:markers stroke fill"
+       style="fill:#3f6fb5;fill-opacity:1;stroke-width:1.00001;paint-order:markers stroke fill"
        id="rect1581" />
   </g>
   <use
@@ -4523,7 +4523,7 @@
     <path
        d="m 390,303 c -3.8423,0 -7,3.1577 -7,7 0,3.8423 3.1577,7 7,7 h 0.002 0.002 c 1.87564,-0.003 3.67272,-0.76017 4.98632,-2.09961 l -0.5332,0.38867 c -0.11526,0.0576 0.0157,0.0317 0.31836,-0.19531 l 0.12305,-0.0918 4.90234,-5.00195 -1.37305,-1.40039 -3.39843,-3.4668 C 393.71163,303.77081 391.89527,303.00042 390,303 Z m 0,4 c 0.81332,1.8e-4 1.58867,0.3294 2.1543,0.91406 l 0.006,0.004 2.03906,2.08203 -1.82031,1.85547 -0.01,0.006 -0.23437,0.23828 C 391.5716,312.67385 390.80272,312.9983 389.99805,313 388.31849,312.999 387,311.67984 387,310 c 0,-1.6805 1.3195,-3 3,-3 z"
        id="path64497"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
     <path
        d="m 397,310.0001 -3.4079,-3.4767 C 392.65045,305.55007 391.3543,305.0003 390,305 c -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path64499"
@@ -4541,7 +4541,7 @@
     <path
        d="m 390,303 c -3.8423,0 -7,3.1577 -7,7 0,3.8423 3.1577,7 7,7 h 0.002 0.002 c 1.87564,-0.003 3.67272,-0.76017 4.98632,-2.09961 l -0.5332,0.38867 c -0.11526,0.0576 0.0157,0.0317 0.31836,-0.19531 l 0.12305,-0.0918 4.90234,-5.00195 -1.37305,-1.40039 -3.39843,-3.4668 C 393.71163,303.77081 391.89527,303.00042 390,303 Z m 0,4 c 0.81332,1.8e-4 1.58867,0.3294 2.1543,0.91406 l 0.006,0.004 2.03906,2.08203 -1.82031,1.85547 -0.01,0.006 -0.23437,0.23828 C 391.5716,312.67385 390.80272,312.9983 389.99805,313 388.31849,312.999 387,311.67984 387,310 c 0,-1.6805 1.3195,-3 3,-3 z"
        id="path64790"
-       style="fill:#5e81ac;fill-opacity:1" />
+       style="fill:#3f6fb5;fill-opacity:1" />
     <path
        d="m 395.8,310.00008 -2.72632,-2.78136 C 392.32036,306.44006 391.28344,306.00024 390.2,306 c -2.20912,0 -4,1.79088 -4,4 0,2.20912 1.79088,4 4,4 1.0724,-0.002 2.09936,-0.43355 2.85024,-1.1992 0.003,-0.002 0.007,-0.003 0.0104,-0.006 z"
        id="path64792"
@@ -4562,7 +4562,7 @@
        cy="416"
        r="8"
        id="circle64882"
-       style="fill:#5e81ac;fill-opacity:1;stroke-width:1.6;opacity:0.35" />
+       style="fill:#3f6fb5;fill-opacity:1;stroke-width:1.6;opacity:0.35" />
     <circle
        cx="328"
        cy="416"
@@ -4583,7 +4583,7 @@
     <path
        d="m 328,431 c -3.8423,0 -7,3.1577 -7,7 0,3.8423 3.1577,7 7,7 h 0.002 0.002 c 1.87564,-0.003 3.67272,-0.76017 4.98632,-2.09961 l -0.5332,0.38867 c -0.11526,0.0576 0.0157,0.0317 0.31836,-0.19531 l 0.12305,-0.0918 4.90234,-5.00195 -1.37305,-1.40039 -3.39843,-3.4668 C 331.71163,431.77081 329.89527,431.00042 328,431 Z m 0,4 c 0.81332,1.8e-4 1.58867,0.3294 2.1543,0.91406 l 0.006,0.004 2.03906,2.08203 -1.82031,1.85547 -0.01,0.006 -0.23437,0.23828 C 329.5716,440.67385 328.80272,440.9983 327.99805,441 326.31849,440.99896 325,439.67984 325,438 c 0,-1.6805 1.3195,-3 3,-3 z"
        id="path64890"
-       style="fill:#5e81ac;fill-opacity:1;opacity:0.35" />
+       style="fill:#3f6fb5;fill-opacity:1;opacity:0.35" />
     <path
        d="m 335,438 -3.4079,-3.4767 c -0.94165,-0.97333 -2.2378,-1.5231 -3.5921,-1.5234 -2.7614,0 -5,2.2386 -5,5 0,2.7614 2.2386,5 5,5 1.3405,-0.002 2.6242,-0.54194 3.5628,-1.499 0.004,-0.002 0.009,-0.004 0.013,-0.007 z"
        id="path64892"
@@ -4762,7 +4762,7 @@
        x="32.808334"
        y="27.78125" />
     <rect
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0144189;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0144189;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        id="rect44045"
        width="0.52916664"
        height="1.5875"
@@ -4780,7 +4780,7 @@
        x="34.395832"
        y="26.19375" />
     <rect
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0203914;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0203914;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        id="rect44051"
        width="3.175"
        height="0.52916664"
@@ -4796,7 +4796,7 @@
        d="m 39.158333,27.78125 c 0,-0.879475 -0.708025,-1.5875 -1.5875,-1.5875 v 1.5875 z" />
     <path
        id="use44057"
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        d="m 39.158333,27.78125 c 0,-0.879475 -0.708025,-1.5875 -1.5875,-1.5875 v 0.529167 c 0.586317,0 1.058334,0.472016 1.058334,1.058333 z" />
   </g>
   <g
@@ -4809,7 +4809,7 @@
        transform="scale(0.26458333)" />
     <path
        id="path44063"
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0943911;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0943911;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        d="m 130,99 c -3.324,0 -6,2.676 -6,6 h 2 c 0,-2.216 1.784,-4 4,-4 z"
        transform="scale(0.26458333)" />
   </g>
@@ -4822,7 +4822,7 @@
        d="m 37.570833,30.95625 c 0.879475,0 1.5875,-0.708025 1.5875,-1.5875 h -1.5875 z" />
     <path
        id="use44069"
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        d="m 37.570833,30.95625 c 0.879475,0 1.5875,-0.708025 1.5875,-1.5875 h -0.529167 c 0,0.586317 -0.472016,1.058334 -1.058333,1.058334 z" />
   </g>
   <g
@@ -4834,7 +4834,7 @@
        d="m 32.808333,29.36875 c 0,0.879475 0.708025,1.5875 1.5875,1.5875 v -1.5875 z" />
     <path
        id="use44075"
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0249743;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        d="m 32.808333,29.36875 c 0,0.879475 0.708025,1.5875 1.5875,1.5875 v -0.529167 c -0.586317,0 -1.058334,-0.472016 -1.058334,-1.058333 z" />
   </g>
   <g
@@ -4849,7 +4849,7 @@
        y="27.78125"
        transform="scale(-1,1)" />
     <rect
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0144189;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0144189;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        id="use44081"
        width="0.52916664"
        height="1.5875"
@@ -4869,7 +4869,7 @@
        y="-30.956251"
        transform="scale(1,-1)" />
     <rect
-       style="opacity:1;fill:#5e81ac;fill-opacity:1;stroke:none;stroke-width:0.0203914;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
+       style="opacity:1;fill:#3f6fb5;fill-opacity:1;stroke:none;stroke-width:0.0203914;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;stop-color:#000000"
        id="use44087"
        width="3.175"
        height="0.52916664"
@@ -5290,15 +5290,15 @@
   </g>
   <path
      id="menu-checkbox-checked-normal"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 348.44338,107 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z m 3.89062,5.02539 c 0.12781,0 0.25364,0.0486 0.35157,0.14649 0.19587,0.19587 0.19587,0.51116 0,0.70703 l -4.94922,4.94921 c -0.19587,0.19588 -0.51116,0.19588 -0.70703,0 L 344.20119,115 c -0.19587,-0.19587 -0.19586,-0.51116 0,-0.70703 0.19587,-0.19587 0.51116,-0.19587 0.70703,0 l 2.47461,2.47461 4.59571,-4.5957 c 0.0979,-0.0979 0.22766,-0.14649 0.35546,-0.14649 z" />
   <path
      id="menu-radio-checked-normal"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 348.44338,137 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z m 0,6 c 1.10457,0 2,0.89543 2,2 0,1.10457 -0.89543,2 -2,2 -1.10457,0 -2,-0.89543 -2,-2 0,-1.10457 0.89543,-2 2,-2 z" />
   <path
      id="menu-checkbox-tristate-normal"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 403,107 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z m -3.5,8 h 7 c 0.277,0 0.5,0.223 0.5,0.5 0,0.277 -0.223,0.5 -0.5,0.5 h -7 c -0.277,0 -0.5,-0.223 -0.5,-0.5 0,-0.277 0.223,-0.5 0.5,-0.5 z" />
   <path
      d="m 285,137 c -4.416,0 -8,3.584 -8,8 0,4.416 3.584,8 8,8 4.416,0 8,-3.584 8,-8 0,-4.416 -3.584,-8 -8,-8 z"
@@ -5318,15 +5318,15 @@
      style="opacity:0.2;fill:#000000;stroke-width:0.8" />
   <path
      id="menu-checkbox-checked-focused"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 374.10938,107 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z M 378,112.02539 c 0.12781,0 0.25364,0.0486 0.35157,0.14649 0.19587,0.19587 0.19587,0.51116 0,0.70703 l -4.94922,4.94921 c -0.19587,0.19588 -0.51116,0.19588 -0.70703,0 L 369.86719,115 c -0.19587,-0.19587 -0.19586,-0.51116 0,-0.70703 0.19587,-0.19587 0.51116,-0.19587 0.70703,0 l 2.47461,2.47461 4.59571,-4.5957 c 0.0979,-0.0979 0.22766,-0.14649 0.35546,-0.14649 z" />
   <path
      id="menu-radio-checked-focused"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 374.10938,137 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z m 0,6 c 1.10457,0 2,0.89543 2,2 0,1.10457 -0.89543,2 -2,2 -1.10457,0 -2,-0.89543 -2,-2 0,-1.10457 0.89543,-2 2,-2 z" />
   <path
      id="menu-checkbox-tristate-focused"
-     style="fill:#5e81ac;fill-opacity:1"
+     style="fill:#3f6fb5;fill-opacity:1"
      d="m 428.666,107 a 8,8 0 0 0 -8,8 8,8 0 0 0 8,8 8,8 0 0 0 8,-8 8,8 0 0 0 -8,-8 z m -3.5,8 h 7 c 0.277,0 0.5,0.223 0.5,0.5 0,0.277 -0.223,0.5 -0.5,0.5 h -7 c -0.277,0 -0.5,-0.223 -0.5,-0.5 0,-0.277 0.223,-0.5 0.5,-0.5 z" />
   <g
      id="resize-grip-normal">
@@ -5346,7 +5346,7 @@
   <path
      id="expand-progress-pattern-normal"
      d="m 0,170 v 10 h 10 v -10 z"
-     style="fill:#5e81ac;fill-opacity:1" />
+     style="fill:#3f6fb5;fill-opacity:1" />
   <path
      id="expand-progress-normal"
      d="m 0,180 v 10 h 10 v -10 z"
